@@ -48,7 +48,7 @@ gcc main.c encode.c decode.c -o stego
 ---
 ## Usage 
 🔹 **Encoding** (Hiding a secret file)\
-./a.out -e <source_image.bmp> <secret_file> <optional_output.bmp>\
+./stego -e <source_image.bmp> <secret_file> <optional_output.bmp>\
 Examples :\
 ./stego -e input.bmp password.txt\
 ./stego -e input.bmp sample.c encrypted.bmp\
